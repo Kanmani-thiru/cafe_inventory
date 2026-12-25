@@ -39,12 +39,12 @@ Three
 
 ## Project Structure
 
-cafe_inventory/
-├── Product.java
-├── Main.java
-├── Warmup.java
-├── output.txt
-└── README.md
+cafe_inventory
+  Product.java
+  Main.java
+  Warmup.java
+  output.txt
+  README.md
 
 ## How to Run
 
